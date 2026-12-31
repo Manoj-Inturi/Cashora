@@ -59,8 +59,8 @@ Copy-Item .\backend\Banking-Application-Backend-main\.env.example .\backend\Bank
 Edit `backend/Banking-Application-Backend-main/.env`:
 
 ```env
-MONGO_URL=mongodb+srv://YOUR_DB_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER.mongodb.net/cashora?retryWrites=true&w=majority
-JWT_SECRET=PASTE_A_LONG_RANDOM_SECRET_HERE
+MONGO_URL=your_mongodb_atlas_connection_string
+JWT_SECRET=your_random_secret
 PORT=3000
 ```
 
