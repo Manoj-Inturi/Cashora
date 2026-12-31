@@ -1,0 +1,49 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "rewrites": [
+    {
+      "source": "/api/auth/register",
+      "destination": "/api/bridge?path=auth/register"
+    },
+    {
+      "source": "/api/auth/login",
+      "destination": "/api/bridge?path=auth/login"
+    },
+    {
+      "source": "/api/auth/logout",
+      "destination": "/api/bridge?path=auth/logout"
+    },
+    {
+      "source": "/api/accounts/treasury",
+      "destination": "/api/bridge?path=accounts/treasury"
+    },
+    {
+      "source": "/api/accounts/balance/:accountId",
+      "destination": "/api/bridge?path=accounts/balance/:accountId"
+    },
+    {
+      "source": "/api/accounts/",
+      "destination": "/api/bridge?path=accounts"
+    },
+    {
+      "source": "/api/accounts",
+      "destination": "/api/bridge?path=accounts"
+    },
+    {
+      "source": "/api/transactions/",
+      "destination": "/api/bridge?path=transactions"
+    },
+    {
+      "source": "/api/transactions",
+      "destination": "/api/bridge?path=transactions"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
