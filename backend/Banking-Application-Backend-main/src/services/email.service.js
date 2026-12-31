@@ -53,3 +53,15 @@ const sendEmail = async (to, subject, text, html) => {
     console.error('Error sending email:', error.message);
   }
 };
+
+const sendTransactionFailureEmail = async (userEmail, name, amount, toAccount) => {
+  console.log(
+    `Transaction failure notification skipped for ${userEmail}. Email notifications are optional.`
+  );
+};
+
+module.exports = {
+  sendRegistrationEmail,
+  sendTransactionEmail,
+  sendTransactionFailureEmail,
+};
