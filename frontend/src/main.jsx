@@ -10,7 +10,7 @@ import './style.css';
 
 const TOKEN_KEY = 'cashora_token';
 const USER_KEY = 'cashora_user';
-const API_PREFIX = '/api';
+const API_PREFIX = `${import.meta.env.VITE_API_BASE_URL || ''}/api`;
 
 async function apiRequest(path, { method = 'GET', body, token } = {}) {
   let response;
